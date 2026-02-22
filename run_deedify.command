@@ -1,18 +1,4 @@
 #!/bin/bash
-trap "kill 0" EXIT
-
-echo "Starting Deedify..."
-
-cd backend
-source venv/bin/activate
-uvicorn main:app --host 0.0.0.0 --port 8000 &
-
-cd ../deedify-webapp
-npm run dev &
-
-wait
-
-#!/bin/bash
 
 # Get the directory where the script is located
 DIR="$( cd "$( dirname "${BASH_SOURCE[0]}" )" && pwd )"

@@ -1,22 +1,3 @@
-import pandas as pd
-from sklearn.ensemble import RandomForestRegressor, RandomForestClassifier
-import pickle
-import os
-
-def train():
-    print("Training models...")
-    # Dummy training logic
-    if not os.path.exists('models'):
-        os.makedirs('models')
-    
-    with open('models/valuation_model.pkl', 'wb') as f:
-        pickle.dump(None, f)
-    with open('models/recommendation_model.pkl', 'wb') as f:
-        pickle.dump(None, f)
-    print("Models trained and saved.")
-
-if __name__ == "__main__":
-    train()
 
 import pandas as pd
 import numpy as np
