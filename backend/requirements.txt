@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+scikit-learn
+pandas
+numpy
+python-multipart
+python-dotenv
+
+fastapi
+uvicorn
+scikit-learn
+pandas
+numpy
+pydantic
+fastapi-cors
